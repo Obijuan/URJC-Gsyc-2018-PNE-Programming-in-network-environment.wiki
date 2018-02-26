@@ -23,3 +23,7 @@ Let's **review the concepts** we have learned so far
 
 ![](https://github.com/Obijuan/URJC-Gsyc-2018-PNE-Programming-in-network-environment/raw/master/wiki/L6/src/client-server-sockets.svg?sanitize=true)
 
+## Requesting a web page
+
+Let's understand what is happening when a browser connects to a web server for viewing a web page. This is the initial scenario:
+
