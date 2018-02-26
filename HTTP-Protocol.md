@@ -86,3 +86,8 @@ This is the **format** of the response message. It is the same than for the requ
 This is an **example** of a response message:
 
 ![](https://github.com/Obijuan/URJC-Gsyc-2018-PNE-Programming-in-network-environment/raw/master/wiki/L6/src/http-request-response-example.svg?sanitize=true)
+
+# Example of a web server in python
+
+# HTTP python library
+
