@@ -6,7 +6,7 @@
 
 # Review of concepts
 
-Let's review the concepts we havne learned so far
+Let's **review the concepts** we have learned so far
 
 * **Network programming**: From isolated computers to the cloud
 * **IP Address**
