@@ -248,11 +248,14 @@ httpd.serve_forever()
 
 ## Exercise 2
 
-* Launch this server and test that it is working
+* Launch this server and test that it is working. You can download it from here: [server-http.py](https://github.com/Obijuan/URJC-Gsyc-2018-PNE-Programming-in-network-environment/raw/master/wiki/L6/Download/server-http.py)
 
 ## Exercise 3
 * Modify this server to beahve like the previous example: When accessing the resources "/" and "/new", it will deliver the index.html and new.html pages respectivelly. If another resource is requested, the error.html page will be sent
 
 ## Exercise 4
 
-* 
+* Study how the client works. Launch the server and test the client. Test that the client received the request files for the "/" and "/new" resources. You can download the client from here: [client-http.py](https://github.com/Obijuan/URJC-Gsyc-2018-PNE-Programming-in-network-environment/raw/master/wiki/L6/Download/client-http.py)
+
+
+
