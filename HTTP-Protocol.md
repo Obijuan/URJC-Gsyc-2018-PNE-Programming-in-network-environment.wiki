@@ -77,12 +77,12 @@ And this is an **example** of a real message:
 
 In this exampe, there is no body (it is empty)
 
-### Response message
+### Response messages
 
 This is the **format** of the response message. It is the same than for the request message
 
-![](https://github.com/Obijuan/URJC-Gsyc-2018-PNE-Programming-in-network-environment/raw/master/wiki/L6/src/http-request-response-example.svg)
+![](https://github.com/Obijuan/URJC-Gsyc-2018-PNE-Programming-in-network-environment/raw/master/wiki/L6/src/http-request-response-example.svg?sanitize=true)
 
 This is an **example** of a response message:
 
-![](https://github.com/Obijuan/URJC-Gsyc-2018-PNE-Programming-in-network-environment/raw/master/wiki/L6/src/http-request-response-example.svg)
+![](https://github.com/Obijuan/URJC-Gsyc-2018-PNE-Programming-in-network-environment/raw/master/wiki/L6/src/http-request-response-example.svg?sanitize=true)
