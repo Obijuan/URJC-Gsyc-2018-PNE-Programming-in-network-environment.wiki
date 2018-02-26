@@ -49,4 +49,12 @@ The server receives the **request message** and reads the **html file** from the
 
 ![](https://github.com/Obijuan/URJC-Gsyc-2018-PNE-Programming-in-network-environment/raw/master/wiki/L6/src/client-server-sockets-web-3.svg?sanitize=true)
 
+### Step 4: The server sends a response message
 
+The server builds a **response message**, composed of different fields. The HTML contets are located in the end of the message
+
+### Step 5: The browser renders the page on the screen
+
+The client receive the **html content** and shows it on the screen
+
+![](https://github.com/Obijuan/URJC-Gsyc-2018-PNE-Programming-in-network-environment/raw/master/wiki/L6/src/client-server-sockets-web-5.svg?sanitize=true)
