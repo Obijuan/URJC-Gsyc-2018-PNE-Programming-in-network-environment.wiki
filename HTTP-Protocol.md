@@ -246,5 +246,13 @@ httpd.serve_forever()
 # https://github.com/joshmaker/simple-python-webserver/blob/master/server.py
 ```
 
-# Exercises
+## Exercise 2
 
+* Launch this server and test that it is working
+
+## Exercise 3
+* Modify this server to beahve like the previous example: When accessing the resources "/" and "/new", it will deliver the index.html and new.html pages respectivelly. If another resource is requested, the error.html page will be sent
+
+## Exercise 4
+
+* 
