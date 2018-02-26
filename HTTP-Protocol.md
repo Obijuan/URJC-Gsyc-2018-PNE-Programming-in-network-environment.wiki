@@ -203,6 +203,9 @@ except socket.error:
 
 The **example file** can be downloaded from here: [server_web_file.py](https://github.com/Obijuan/URJC-Gsyc-2018-PNE-Programming-in-network-environment/raw/master/wiki/L6/Download/server_web_file.py). The html files are located here: ([index.html](https://github.com/Obijuan/URJC-Gsyc-2018-PNE-Programming-in-network-environment/raw/master/wiki/L6/Download/index.html)) ([new.html](https://github.com/Obijuan/URJC-Gsyc-2018-PNE-Programming-in-network-environment/raw/master/wiki/L6/Download/new.html)) ([error.html](https://github.com/Obijuan/URJC-Gsyc-2018-PNE-Programming-in-network-environment/raw/master/wiki/L6/Download/error.html))
 
+## Exercise 1: 
+* Understand the code. Download the file and test it
+
 # HTTP python library
 
 # Exercises
