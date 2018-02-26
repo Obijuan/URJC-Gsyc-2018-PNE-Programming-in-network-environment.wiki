@@ -73,7 +73,9 @@ This is the **format** of the Request messages
 
 And this is an **example** of a real message:
 
+![](https://github.com/Obijuan/URJC-Gsyc-2018-PNE-Programming-in-network-environment/raw/master/wiki/L6/src/http-request-message-example.svg?sanitize=true)
 
+In this exampe, there is no body (it is empty)
 
 ### Response message
 
