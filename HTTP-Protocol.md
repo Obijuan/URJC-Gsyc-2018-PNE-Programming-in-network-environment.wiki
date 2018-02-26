@@ -20,4 +20,5 @@ Let's **review the concepts** we have learned so far
 
 * The **HTTP protocol** is the language spoken between a **browser** (client) and a **web server**
 
+![](https://github.com/Obijuan/URJC-Gsyc-2018-PNE-Programming-in-network-environment/raw/master/wiki/L6/src/client-server-sockets.svg?sanitize=true)
 
