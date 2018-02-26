@@ -15,3 +15,6 @@ Let's **review the concepts** we have learned so far
 * **Client-server model**
 * **Protocols**: The spoken language between computers
 * **Web and HTTP**
+
+# The HTTP Protocol
+
