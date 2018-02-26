@@ -58,3 +58,7 @@ The server builds a **response message**, composed of different fields. The HTML
 The client receive the **html content** and shows it on the screen
 
 ![](https://github.com/Obijuan/URJC-Gsyc-2018-PNE-Programming-in-network-environment/raw/master/wiki/L6/src/client-server-sockets-web-5.svg?sanitize=true)
+
+## HTTP messages
+
+
