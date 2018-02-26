@@ -47,6 +47,6 @@ The client take the initiatie (always) and sends a **request message**, for obta
 
 The server receives the **request message** and reads the **html file** from the **hard disk**
 
-![](https://github.com/Obijuan/URJC-Gsyc-2018-PNE-Programming-in-network-environment/raw/master/wiki/L6/src/client-server-sockets-web-3.svg)
+![](https://github.com/Obijuan/URJC-Gsyc-2018-PNE-Programming-in-network-environment/raw/master/wiki/L6/src/client-server-sockets-web-3.svg?sanitize=true)
 
 
