@@ -37,4 +37,16 @@ When we write an **URL** in the browser, we are requesting a web page from the s
 
 Now the client and server can **communicate** by means of the "blue" sockets. When they **write** to the sockets, the data is **sent**. When they **read** from them, the data is **received**. There is a **bidirectional communication** channel established
 
+### Step 2: The client sends a request message for a web page
+
+The client take the initiatie (always) and sends a **request message**, for obtaining the web page that the user wants to see
+
+![](https://github.com/Obijuan/URJC-Gsyc-2018-PNE-Programming-in-network-environment/raw/master/wiki/L6/src/client-server-sockets-web-2.svg?sanitize=true)
+
+### Step 3: The server reads the page from the disk
+
+The server receives the **request message** and reads the **html file** from the **hard disk**
+
+![](https://github.com/Obijuan/URJC-Gsyc-2018-PNE-Programming-in-network-environment/raw/master/wiki/L6/src/client-server-sockets-web-3.svg)
+
 
