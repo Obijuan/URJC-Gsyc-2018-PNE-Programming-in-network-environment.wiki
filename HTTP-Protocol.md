@@ -91,3 +91,5 @@ This is an **example** of a response message:
 
 # HTTP python library
 
+# Exercises
+
