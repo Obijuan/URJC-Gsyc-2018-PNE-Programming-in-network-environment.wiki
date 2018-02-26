@@ -67,6 +67,13 @@ The lines are divided into two parts: the **heather** and the **body**. There is
 
 ### Request messages
 
+This is the **format** of the Request messages
+
+![](https://github.com/Obijuan/URJC-Gsyc-2018-PNE-Programming-in-network-environment/raw/master/wiki/L6/src/http-request-message.svg)
+
+And this is an **example** of a real message:
+
+
 
 ### Response message
 
