@@ -18,3 +18,6 @@ Let's **review the concepts** we have learned so far
 
 # The HTTP Protocol
 
+* The **HTTP protocol** is the language spoken between a **browser** (client) and a **web server**
+
+
