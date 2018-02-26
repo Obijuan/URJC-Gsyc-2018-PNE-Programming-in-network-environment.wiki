@@ -29,6 +29,12 @@ Let's understand what is happening when a browser connects to a web server for v
 
 ![](https://github.com/Obijuan/URJC-Gsyc-2018-PNE-Programming-in-network-environment/raw/master/wiki/L6/src/client-server-sockets-web-0.svg?sanitize=true)
 
-### Step 1: Connection stablishment
+### Step 1: Connection establishment
+
+When we write an **URL** in the browser, we are requesting a web page from the server. The client creates a socket and **establish a connection** with the server. The server creates a new **socket** (clientsocket) for **interchanging data** with the **client** (in both directions). The original sockets continues listening for new connections
+
+![](https://github.com/Obijuan/URJC-Gsyc-2018-PNE-Programming-in-network-environment/raw/master/wiki/L6/src/client-server-sockets-web-1.svg)
+
+Now the client and server can **communicate** by means of the "blue" sockets. When they **write** to the sockets, the data is **sent**. When they **read** from them, the data is **received**. There is a **bidirectional communication** channel established
 
 
