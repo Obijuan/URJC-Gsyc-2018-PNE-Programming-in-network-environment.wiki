@@ -198,7 +198,7 @@ try:
         clientsocket.close()
 
 except socket.error:
-    print("Socket error. Problemas with the PORT {}".format(PORT))
+    print("Socket error. Problem with the PORT {}".format(PORT))
     print("Launch it again in another port (and check the IP)")
 
 ```
@@ -253,7 +253,7 @@ httpd.serve_forever()
 * Launch this server and test that it is working. You can download it from here: [server-http.py](https://github.com/Obijuan/URJC-Gsyc-2018-PNE-Programming-in-network-environment/raw/master/wiki/L6/Download/server-http.py)
 
 ## Exercise 3
-* Modify this server to beahve like the previous example: When accessing the resources "/" and "/new", it will deliver the index.html and new.html pages respectivelly. If another resource is requested, the error.html page will be sent
+* Modify this server to behave like the previous example: When accessing the resources "/" and "/new", it will deliver the index.html and new.html pages respectively. If another resource is requested, the error.html page will be sent
 
 ## Exercise 4
 
