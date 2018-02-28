@@ -210,7 +210,29 @@ The **example file** can be downloaded from here: [server_web_file.py](https://g
 
 * **Instructions**: Follow these steps:
 
-  1. Download the Server and the html file: [server_web_file.py](https://github.com/Obijuan/URJC-Gsyc-2018-PNE-Programming-in-network-environment/raw/master/wiki/L6/Download/server_web_file.py), [index.html](https://github.com/Obijuan/URJC-Gsyc-2018-PNE-Programming-in-network-environment/raw/master/wiki/L6/Download/index.html), [new.html](https://github.com/Obijuan/URJC-Gsyc-2018-PNE-Programming-in-network-environment/raw/master/wiki/L6/Download/new.html), [error.html](https://github.com/Obijuan/URJC-Gsyc-2018-PNE-Programming-in-network-environment/raw/master/wiki/L6/Download/error.html)
+1. Download the Server and the html file: [server_web_file.py](https://github.com/Obijuan/URJC-Gsyc-2018-PNE-Programming-in-network-environment/raw/master/wiki/L6/Download/server_web_file.py), [index.html](https://github.com/Obijuan/URJC-Gsyc-2018-PNE-Programming-in-network-environment/raw/master/wiki/L6/Download/index.html), [new.html](https://github.com/Obijuan/URJC-Gsyc-2018-PNE-Programming-in-network-environment/raw/master/wiki/L6/Download/new.html), [error.html](https://github.com/Obijuan/URJC-Gsyc-2018-PNE-Programming-in-network-environment/raw/master/wiki/L6/Download/error.html)
+
+2. Create a working directorio in R drive. Let's call it work
+
+3. Copy all the files to that folder (The server and the html files)
+
+3. Open the Windows command line and execute the following comands
+
+* Change to the R drive
+```
+R:
+```
+* Enter to the working folder we've already created before
+```
+cd work
+```
+* Launch the server
+```
+c:\Python36-32\python.exe server_web_file.py
+```
+
+4. Open the web browser and enter the following URL:  localhost:9006
+
 
 # HTTP python library
 
