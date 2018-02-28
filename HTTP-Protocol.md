@@ -208,6 +208,10 @@ The **example file** can be downloaded from here: [server_web_file.py](https://g
 ## Exercise 1: 
 * Understand the code. Download the file and test it
 
+* **Instructions**: Follow these steps:
+
+  1. Download the Server and the html file: [server_web_file.py](https://github.com/Obijuan/URJC-Gsyc-2018-PNE-Programming-in-network-environment/raw/master/wiki/L6/Download/server_web_file.py), [index.html](https://github.com/Obijuan/URJC-Gsyc-2018-PNE-Programming-in-network-environment/raw/master/wiki/L6/Download/index.html), [new.html](https://github.com/Obijuan/URJC-Gsyc-2018-PNE-Programming-in-network-environment/raw/master/wiki/L6/Download/new.html), [error.html](https://github.com/Obijuan/URJC-Gsyc-2018-PNE-Programming-in-network-environment/raw/master/wiki/L6/Download/error.html)
+
 # HTTP python library
 
 Python includes the **http library** that makes the live easier for us when implementing a **web server**. Here is an example code of a basic web server:
